@@ -1,0 +1,3 @@
+﻿method,data_type,what_it_captures,strength,limitation,role_in_project
+HOG,image,"Edges, outlines, facade rhythm, structural geometry",Useful for reading architectural structure and repeated arcade patterns,"Does not understand atmosphere, meaning, sacredness, tourism, or reflection",Used as a comparison method for structural image vectorisation
+CLIP,image and text,Semantic relation between image and atmospheric text prompts,"Useful for classifying images into sacred, touristic, floating, echoing, and golden atmospheres",Less precise for exact architectural component detection,Selected as the main image-text classification model for fragment generation

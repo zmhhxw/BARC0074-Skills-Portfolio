@@ -1,0 +1,21 @@
+﻿rule_id,keyword,atmosphere_label,spatial_operation,fragment_type,height_factor,spread_factor,motion_factor,design_reason
+1,sacred,sacred atmosphere in Venice,create vertical tower,tower,1.9,0.7,0.6,The sacred keyword becomes a tall compressed vertical element that recalls the ceremonial dominance of St Mark's Campanile.
+2,arcade,echoing arcade architecture,repeat arcade,arch,1.2,1.8,0.9,The arcade keyword is translated into repeated arches that stretch laterally to produce an echoing spatial rhythm.
+3,water,floating water reflection,generate floating reflective plane,floating_plane,0.6,1.7,1.4,The water keyword becomes a low reflective plane that spreads across the square like a temporary lagoon surface.
+4,reflection,floating water reflection,mirror facade fragments,facade_panel,1.1,1.3,1.2,The reflection keyword generates mirrored facade panels that visually dissolve solid architecture into unstable images.
+5,golden,golden light on a basilica facade,layer luminous facade panels,facade_panel,1.4,1.2,0.7,The golden keyword becomes layered facade panels that concentrate warm light around the basilica-like surface.
+6,tourists,touristic crowd in a public square,form dense crowd cluster,cluster,0.8,1.6,1.8,The tourists keyword is transformed into many small clustered elements that simulate crowd density and movement.
+7,sound,echoing arcade architecture,curve acoustic arch sequence,arch,1.3,1.5,1.5,"The sound keyword becomes a curved sequence of arches that suggests echo, resonance, and repeated footsteps."
+8,floating,floating water reflection,lift fragmented planes,floating_plane,0.9,1.4,1.6,The floating keyword produces suspended reflective planes that detach the square from stable ground.
+9,commercial,touristic crowd in a public square,insert market cluster,cluster,0.7,1.5,1.3,The commercial keyword becomes a loose cluster of low elements that marks the square as a space of exchange and consumption.
+10,dissolve,fragmented architectural memory,break block edges,broken_block,1.0,1.4,1.5,The dissolve keyword fragments solid blocks so that architectural memory appears incomplete and eroded.
+11,light,golden light on a basilica facade,tilt light-catching panels,facade_panel,1.3,1.1,0.8,The light keyword is converted into angled panels that catch and redirect golden illumination across the facade.
+12,unreal,fragmented architectural memory,misalign broken blocks,broken_block,1.5,1.2,1.4,The unreal keyword becomes misaligned fragments that make the reconstructed square feel dreamlike and unstable.
+13,movement,urban performance in a historical square,arrange dynamic stage cluster,cluster,0.9,1.7,2.0,The movement keyword generates dynamic clustered elements that choreograph circulation like a public performance.
+14,overwhelmed,touristic crowd in a public square,compress dense vertical cluster,cluster,1.4,0.8,1.7,The overwhelmed keyword is translated into compressed dense clusters that intensify spatial pressure in the square.
+15,architecture,fragmented architectural memory,assemble memory facade,facade_panel,1.6,1.3,0.6,The architecture keyword becomes assembled facade panels that reconstruct Venice through partial remembered surfaces.
+16,stage,urban performance in a historical square,raise public platform,floating_plane,0.8,1.6,1.5,The stage keyword becomes a raised plane that frames the square as a place for civic and tourist performance.
+17,strange,fragmented architectural memory,rotate broken block fragments,broken_block,1.2,1.1,1.6,The strange keyword rotates familiar architectural fragments to create an uncanny version of St Mark's Square.
+18,creates,urban performance in a historical square,generate modular performance fragments,cluster,1.0,1.5,1.4,The creates keyword becomes modular fragments that allow the square to continuously produce new spatial events.
+19,feels,sacred atmosphere in Venice,soften vertical threshold,arch,1.5,1.0,0.8,The feels keyword becomes softened arch thresholds that translate emotional atmosphere into bodily passage.
+20,like,golden light on a basilica facade,approximate basilica facade rhythm,facade_panel,1.4,1.4,0.7,The like keyword produces approximate facade rhythms that imitate the basilica without directly copying it.

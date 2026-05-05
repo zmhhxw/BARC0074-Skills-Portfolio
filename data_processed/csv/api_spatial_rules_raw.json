@@ -1,0 +1,222 @@
+[
+  {
+    "rule_id": 1,
+    "keyword": "sacred",
+    "atmosphere_label": "sacred atmosphere in Venice",
+    "spatial_operation": "create vertical tower",
+    "fragment_type": "tower",
+    "height_factor": 1.9,
+    "spread_factor": 0.7,
+    "motion_factor": 0.6,
+    "design_reason": "The sacred keyword becomes a tall compressed vertical element that recalls the ceremonial dominance of St Mark's Campanile."
+  },
+  {
+    "rule_id": 2,
+    "keyword": "arcade",
+    "atmosphere_label": "echoing arcade architecture",
+    "spatial_operation": "repeat arcade",
+    "fragment_type": "arch",
+    "height_factor": 1.2,
+    "spread_factor": 1.8,
+    "motion_factor": 0.9,
+    "design_reason": "The arcade keyword is translated into repeated arches that stretch laterally to produce an echoing spatial rhythm."
+  },
+  {
+    "rule_id": 3,
+    "keyword": "water",
+    "atmosphere_label": "floating water reflection",
+    "spatial_operation": "generate floating reflective plane",
+    "fragment_type": "floating_plane",
+    "height_factor": 0.6,
+    "spread_factor": 1.7,
+    "motion_factor": 1.4,
+    "design_reason": "The water keyword becomes a low reflective plane that spreads across the square like a temporary lagoon surface."
+  },
+  {
+    "rule_id": 4,
+    "keyword": "reflection",
+    "atmosphere_label": "floating water reflection",
+    "spatial_operation": "mirror facade fragments",
+    "fragment_type": "facade_panel",
+    "height_factor": 1.1,
+    "spread_factor": 1.3,
+    "motion_factor": 1.2,
+    "design_reason": "The reflection keyword generates mirrored facade panels that visually dissolve solid architecture into unstable images."
+  },
+  {
+    "rule_id": 5,
+    "keyword": "golden",
+    "atmosphere_label": "golden light on a basilica facade",
+    "spatial_operation": "layer luminous facade panels",
+    "fragment_type": "facade_panel",
+    "height_factor": 1.4,
+    "spread_factor": 1.2,
+    "motion_factor": 0.7,
+    "design_reason": "The golden keyword becomes layered facade panels that concentrate warm light around the basilica-like surface."
+  },
+  {
+    "rule_id": 6,
+    "keyword": "tourists",
+    "atmosphere_label": "touristic crowd in a public square",
+    "spatial_operation": "form dense crowd cluster",
+    "fragment_type": "cluster",
+    "height_factor": 0.8,
+    "spread_factor": 1.6,
+    "motion_factor": 1.8,
+    "design_reason": "The tourists keyword is transformed into many small clustered elements that simulate crowd density and movement."
+  },
+  {
+    "rule_id": 7,
+    "keyword": "sound",
+    "atmosphere_label": "echoing arcade architecture",
+    "spatial_operation": "curve acoustic arch sequence",
+    "fragment_type": "arch",
+    "height_factor": 1.3,
+    "spread_factor": 1.5,
+    "motion_factor": 1.5,
+    "design_reason": "The sound keyword becomes a curved sequence of arches that suggests echo, resonance, and repeated footsteps."
+  },
+  {
+    "rule_id": 8,
+    "keyword": "floating",
+    "atmosphere_label": "floating water reflection",
+    "spatial_operation": "lift fragmented planes",
+    "fragment_type": "floating_plane",
+    "height_factor": 0.9,
+    "spread_factor": 1.4,
+    "motion_factor": 1.6,
+    "design_reason": "The floating keyword produces suspended reflective planes that detach the square from stable ground."
+  },
+  {
+    "rule_id": 9,
+    "keyword": "commercial",
+    "atmosphere_label": "touristic crowd in a public square",
+    "spatial_operation": "insert market cluster",
+    "fragment_type": "cluster",
+    "height_factor": 0.7,
+    "spread_factor": 1.5,
+    "motion_factor": 1.3,
+    "design_reason": "The commercial keyword becomes a loose cluster of low elements that marks the square as a space of exchange and consumption."
+  },
+  {
+    "rule_id": 10,
+    "keyword": "dissolve",
+    "atmosphere_label": "fragmented architectural memory",
+    "spatial_operation": "break block edges",
+    "fragment_type": "broken_block",
+    "height_factor": 1.0,
+    "spread_factor": 1.4,
+    "motion_factor": 1.5,
+    "design_reason": "The dissolve keyword fragments solid blocks so that architectural memory appears incomplete and eroded."
+  },
+  {
+    "rule_id": 11,
+    "keyword": "light",
+    "atmosphere_label": "golden light on a basilica facade",
+    "spatial_operation": "tilt light-catching panels",
+    "fragment_type": "facade_panel",
+    "height_factor": 1.3,
+    "spread_factor": 1.1,
+    "motion_factor": 0.8,
+    "design_reason": "The light keyword is converted into angled panels that catch and redirect golden illumination across the facade."
+  },
+  {
+    "rule_id": 12,
+    "keyword": "unreal",
+    "atmosphere_label": "fragmented architectural memory",
+    "spatial_operation": "misalign broken blocks",
+    "fragment_type": "broken_block",
+    "height_factor": 1.5,
+    "spread_factor": 1.2,
+    "motion_factor": 1.4,
+    "design_reason": "The unreal keyword becomes misaligned fragments that make the reconstructed square feel dreamlike and unstable."
+  },
+  {
+    "rule_id": 13,
+    "keyword": "movement",
+    "atmosphere_label": "urban performance in a historical square",
+    "spatial_operation": "arrange dynamic stage cluster",
+    "fragment_type": "cluster",
+    "height_factor": 0.9,
+    "spread_factor": 1.7,
+    "motion_factor": 2.0,
+    "design_reason": "The movement keyword generates dynamic clustered elements that choreograph circulation like a public performance."
+  },
+  {
+    "rule_id": 14,
+    "keyword": "overwhelmed",
+    "atmosphere_label": "touristic crowd in a public square",
+    "spatial_operation": "compress dense vertical cluster",
+    "fragment_type": "cluster",
+    "height_factor": 1.4,
+    "spread_factor": 0.8,
+    "motion_factor": 1.7,
+    "design_reason": "The overwhelmed keyword is translated into compressed dense clusters that intensify spatial pressure in the square."
+  },
+  {
+    "rule_id": 15,
+    "keyword": "architecture",
+    "atmosphere_label": "fragmented architectural memory",
+    "spatial_operation": "assemble memory facade",
+    "fragment_type": "facade_panel",
+    "height_factor": 1.6,
+    "spread_factor": 1.3,
+    "motion_factor": 0.6,
+    "design_reason": "The architecture keyword becomes assembled facade panels that reconstruct Venice through partial remembered surfaces."
+  },
+  {
+    "rule_id": 16,
+    "keyword": "stage",
+    "atmosphere_label": "urban performance in a historical square",
+    "spatial_operation": "raise public platform",
+    "fragment_type": "floating_plane",
+    "height_factor": 0.8,
+    "spread_factor": 1.6,
+    "motion_factor": 1.5,
+    "design_reason": "The stage keyword becomes a raised plane that frames the square as a place for civic and tourist performance."
+  },
+  {
+    "rule_id": 17,
+    "keyword": "strange",
+    "atmosphere_label": "fragmented architectural memory",
+    "spatial_operation": "rotate broken block fragments",
+    "fragment_type": "broken_block",
+    "height_factor": 1.2,
+    "spread_factor": 1.1,
+    "motion_factor": 1.6,
+    "design_reason": "The strange keyword rotates familiar architectural fragments to create an uncanny version of St Mark's Square."
+  },
+  {
+    "rule_id": 18,
+    "keyword": "creates",
+    "atmosphere_label": "urban performance in a historical square",
+    "spatial_operation": "generate modular performance fragments",
+    "fragment_type": "cluster",
+    "height_factor": 1.0,
+    "spread_factor": 1.5,
+    "motion_factor": 1.4,
+    "design_reason": "The creates keyword becomes modular fragments that allow the square to continuously produce new spatial events."
+  },
+  {
+    "rule_id": 19,
+    "keyword": "feels",
+    "atmosphere_label": "sacred atmosphere in Venice",
+    "spatial_operation": "soften vertical threshold",
+    "fragment_type": "arch",
+    "height_factor": 1.5,
+    "spread_factor": 1.0,
+    "motion_factor": 0.8,
+    "design_reason": "The feels keyword becomes softened arch thresholds that translate emotional atmosphere into bodily passage."
+  },
+  {
+    "rule_id": 20,
+    "keyword": "like",
+    "atmosphere_label": "golden light on a basilica facade",
+    "spatial_operation": "approximate basilica facade rhythm",
+    "fragment_type": "facade_panel",
+    "height_factor": 1.4,
+    "spread_factor": 1.4,
+    "motion_factor": 0.7,
+    "design_reason": "The like keyword produces approximate facade rhythms that imitate the basilica without directly copying it."
+  }
+]
